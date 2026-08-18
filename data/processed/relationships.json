@@ -1,0 +1,778 @@
+[
+  {
+    "source_id": "603f7517-d09f-4c2b-99f1-c0663771be72",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "80945192-091b-4a48-bafd-bde67fb0c4b1",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Gemini' was found in the source record's text."
+  },
+  {
+    "source_id": "6c06dca5-edb1-4688-bf48-5c143e8a8256",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "80945192-091b-4a48-bafd-bde67fb0c4b1",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Gemini' was found in the source record's text."
+  },
+  {
+    "source_id": "bee1f9da-54e8-4f05-bd25-6d2fa21b956a",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "80945192-091b-4a48-bafd-bde67fb0c4b1",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Gemini' was found in the source record's text."
+  },
+  {
+    "source_id": "2b5ed738-e9f2-4890-b72d-b52cc01d7472",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "80945192-091b-4a48-bafd-bde67fb0c4b1",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Gemini' was found in the source record's text."
+  },
+  {
+    "source_id": "fb6a718e-63e1-421f-92a1-f3eecc376e04",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "80945192-091b-4a48-bafd-bde67fb0c4b1",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Gemini' was found in the source record's text."
+  },
+  {
+    "source_id": "474e1058-2821-47f1-bf29-a438a0ec9a16",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "9fcb1c6f-4874-4d9c-b030-33583b64faa5",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Hugging Face' was found in the source record's text."
+  },
+  {
+    "source_id": "146efeb7-d5a0-4003-89d5-7bfc53482b2e",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "178fe667-d794-4b01-ae4d-06eb920db162",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Cursor' was found in the source record's text."
+  },
+  {
+    "source_id": "27ec0288-05c6-4b8d-ac01-3da8c8ad7792",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "80945192-091b-4a48-bafd-bde67fb0c4b1",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Gemini' was found in the source record's text."
+  },
+  {
+    "source_id": "027dcb93-ddfd-45fa-8ede-19f57aa5131d",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "80945192-091b-4a48-bafd-bde67fb0c4b1",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Gemini' was found in the source record's text."
+  },
+  {
+    "source_id": "027dcb93-ddfd-45fa-8ede-19f57aa5131d",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "178fe667-d794-4b01-ae4d-06eb920db162",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Cursor' was found in the source record's text."
+  },
+  {
+    "source_id": "2cfa0c3f-7cff-4bd5-8e8a-c826a07b7d2a",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "178fe667-d794-4b01-ae4d-06eb920db162",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Cursor' was found in the source record's text."
+  },
+  {
+    "source_id": "1b42cccd-e5ad-46c9-bb90-272d76bee427",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "d6c43afa-f4af-4fe1-8707-c9eb5199d111",
+    "target_type": "model",
+    "evidence": "Target entity name 'DeepSeek-V3' was found in the source record's text."
+  },
+  {
+    "source_id": "c3bf27d8-4ea5-49bb-9f84-d447cbd271ad",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "178fe667-d794-4b01-ae4d-06eb920db162",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Cursor' was found in the source record's text."
+  },
+  {
+    "source_id": "eab069e5-5eb0-4f02-b6bd-d44f441e89c9",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "80945192-091b-4a48-bafd-bde67fb0c4b1",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Gemini' was found in the source record's text."
+  },
+  {
+    "source_id": "35413d46-f440-43f6-919a-f3c5223ebbeb",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "80945192-091b-4a48-bafd-bde67fb0c4b1",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Gemini' was found in the source record's text."
+  },
+  {
+    "source_id": "35413d46-f440-43f6-919a-f3c5223ebbeb",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "178fe667-d794-4b01-ae4d-06eb920db162",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Cursor' was found in the source record's text."
+  },
+  {
+    "source_id": "c023885d-f934-4f78-b06b-6cc066f8901c",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "80945192-091b-4a48-bafd-bde67fb0c4b1",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Gemini' was found in the source record's text."
+  },
+  {
+    "source_id": "c023885d-f934-4f78-b06b-6cc066f8901c",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "178fe667-d794-4b01-ae4d-06eb920db162",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Cursor' was found in the source record's text."
+  },
+  {
+    "source_id": "03aae3cb-f49e-4774-a27b-a060fe6e8b03",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "80945192-091b-4a48-bafd-bde67fb0c4b1",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Gemini' was found in the source record's text."
+  },
+  {
+    "source_id": "03aae3cb-f49e-4774-a27b-a060fe6e8b03",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "178fe667-d794-4b01-ae4d-06eb920db162",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Cursor' was found in the source record's text."
+  },
+  {
+    "source_id": "a57cfe53-a50e-46b4-afb1-07d185f32dde",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "80945192-091b-4a48-bafd-bde67fb0c4b1",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Gemini' was found in the source record's text."
+  },
+  {
+    "source_id": "a57cfe53-a50e-46b4-afb1-07d185f32dde",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "178fe667-d794-4b01-ae4d-06eb920db162",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Cursor' was found in the source record's text."
+  },
+  {
+    "source_id": "506b323e-b148-4659-ad73-c2ccf0aae307",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "178fe667-d794-4b01-ae4d-06eb920db162",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Cursor' was found in the source record's text."
+  },
+  {
+    "source_id": "12112095-cc95-455e-af2b-e8d4a777feb0",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "80945192-091b-4a48-bafd-bde67fb0c4b1",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Gemini' was found in the source record's text."
+  },
+  {
+    "source_id": "12112095-cc95-455e-af2b-e8d4a777feb0",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "178fe667-d794-4b01-ae4d-06eb920db162",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Cursor' was found in the source record's text."
+  },
+  {
+    "source_id": "edbf735e-6496-44bf-9378-9ef4addb7114",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "178fe667-d794-4b01-ae4d-06eb920db162",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Cursor' was found in the source record's text."
+  },
+  {
+    "source_id": "1a3bfde4-0572-42c6-9d19-2f79d30c526a",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "a10c6772-a687-41bf-810b-027fc8cddd33",
+    "target_type": "model",
+    "evidence": "Target entity name 'DeepSeek-R1' was found in the source record's text."
+  },
+  {
+    "source_id": "8088f1f0-d515-4d4e-a0a6-e3928b8ea4bf",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "178fe667-d794-4b01-ae4d-06eb920db162",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Cursor' was found in the source record's text."
+  },
+  {
+    "source_id": "b45f48c4-b7a3-4a46-a517-a534140b4930",
+    "source_type": "repository",
+    "relation": "references",
+    "target_id": "178fe667-d794-4b01-ae4d-06eb920db162",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Cursor' was found in the source record's text."
+  },
+  {
+    "source_id": "fd338a56-e586-4e91-8a41-1da6d1c9f15d",
+    "source_type": "news",
+    "relation": "mentions",
+    "target_id": "178fe667-d794-4b01-ae4d-06eb920db162",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Cursor' was found in the source record's text."
+  },
+  {
+    "source_id": "a47751be-6551-49d4-89ca-80741b7b6f40",
+    "source_type": "news",
+    "relation": "mentions",
+    "target_id": "847f376b-3cf9-41a6-acb2-3d0c29450b42",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Cohere' was found in the source record's text."
+  },
+  {
+    "source_id": "a47751be-6551-49d4-89ca-80741b7b6f40",
+    "source_type": "news",
+    "relation": "mentions",
+    "target_id": "a2932563-9e07-48fd-9d91-fc8c55e37cec",
+    "target_type": "model",
+    "evidence": "Target entity name 'DeepSeek-V4-Flash' was found in the source record's text."
+  },
+  {
+    "source_id": "0b500927-4afc-452e-9bfc-720e5eb65fda",
+    "source_type": "news",
+    "relation": "mentions",
+    "target_id": "847f376b-3cf9-41a6-acb2-3d0c29450b42",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Cohere' was found in the source record's text."
+  },
+  {
+    "source_id": "376d085b-3ba1-42bd-8224-825e2efb5678",
+    "source_type": "news",
+    "relation": "mentions",
+    "target_id": "c3bf27d8-4ea5-49bb-9f84-d447cbd271ad",
+    "target_type": "repository",
+    "evidence": "Target entity name 'headroom' was found in the source record's text."
+  },
+  {
+    "source_id": "376d085b-3ba1-42bd-8224-825e2efb5678",
+    "source_type": "news",
+    "relation": "mentions",
+    "target_id": "178fe667-d794-4b01-ae4d-06eb920db162",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Cursor' was found in the source record's text."
+  },
+  {
+    "source_id": "764a8d77-2a85-4446-9e76-65280b333729",
+    "source_type": "news",
+    "relation": "mentions",
+    "target_id": "dd4d69fe-3515-4cee-8b53-85dbb31c5958",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Replicate' was found in the source record's text."
+  },
+  {
+    "source_id": "63142793-c1dd-45c9-959e-15a9fe529844",
+    "source_type": "news",
+    "relation": "mentions",
+    "target_id": "26c6e287-06bc-4c00-ad04-1cf0453dc38b",
+    "target_type": "repository",
+    "evidence": "Target entity name 'supervision' was found in the source record's text."
+  },
+  {
+    "source_id": "63142793-c1dd-45c9-959e-15a9fe529844",
+    "source_type": "news",
+    "relation": "mentions",
+    "target_id": "7b0d2fe6-b842-4b14-ac13-e87b07326f24",
+    "target_type": "repository",
+    "evidence": "Target entity name 'nuclear' was found in the source record's text."
+  },
+  {
+    "source_id": "63142793-c1dd-45c9-959e-15a9fe529844",
+    "source_type": "news",
+    "relation": "mentions",
+    "target_id": "80945192-091b-4a48-bafd-bde67fb0c4b1",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Gemini' was found in the source record's text."
+  },
+  {
+    "source_id": "36345371-5448-4809-9331-e476c53ba88b",
+    "source_type": "news",
+    "relation": "mentions",
+    "target_id": "1bd072a4-1cba-4e02-8f03-236be6f167c7",
+    "target_type": "repository",
+    "evidence": "Target entity name 'deepseek-harness' was found in the source record's text."
+  },
+  {
+    "source_id": "36345371-5448-4809-9331-e476c53ba88b",
+    "source_type": "news",
+    "relation": "mentions",
+    "target_id": "0a53b41f-8590-4069-90c2-db7704387601",
+    "target_type": "repository",
+    "evidence": "Target entity name 'python-sdk' was found in the source record's text."
+  },
+  {
+    "source_id": "36345371-5448-4809-9331-e476c53ba88b",
+    "source_type": "news",
+    "relation": "mentions",
+    "target_id": "80945192-091b-4a48-bafd-bde67fb0c4b1",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Gemini' was found in the source record's text."
+  },
+  {
+    "source_id": "36345371-5448-4809-9331-e476c53ba88b",
+    "source_type": "news",
+    "relation": "mentions",
+    "target_id": "a2932563-9e07-48fd-9d91-fc8c55e37cec",
+    "target_type": "model",
+    "evidence": "Target entity name 'DeepSeek-V4-Flash' was found in the source record's text."
+  },
+  {
+    "source_id": "36345371-5448-4809-9331-e476c53ba88b",
+    "source_type": "news",
+    "relation": "mentions",
+    "target_id": "3c42d375-731c-4c1b-89f8-364d002bc283",
+    "target_type": "model",
+    "evidence": "Target entity name 'DeepSeek-V4-Pro' was found in the source record's text."
+  },
+  {
+    "source_id": "fd9c8958-83d6-44d7-82ce-511b01114415",
+    "source_type": "video",
+    "relation": "mentions",
+    "target_id": "80945192-091b-4a48-bafd-bde67fb0c4b1",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Gemini' was found in the source record's text."
+  },
+  {
+    "source_id": "dbc47ae3-3947-4211-bfff-b650ccf5df28",
+    "source_type": "video",
+    "relation": "mentions",
+    "target_id": "3368cfbf-c102-4d9a-b596-0fece6e3b778",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Descript' was found in the source record's text."
+  },
+  {
+    "source_id": "2e71e923-b203-4aef-9004-229255a1d925",
+    "source_type": "video",
+    "relation": "mentions",
+    "target_id": "80945192-091b-4a48-bafd-bde67fb0c4b1",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Gemini' was found in the source record's text."
+  },
+  {
+    "source_id": "0722a558-2f46-4bf0-b6af-aa512f24b186",
+    "source_type": "video",
+    "relation": "mentions",
+    "target_id": "e19f93b7-bb22-4fea-abd6-1495331b2bc4",
+    "target_type": "repository",
+    "evidence": "Target entity name 'AI-For-Beginners' was found in the source record's text."
+  },
+  {
+    "source_id": "0e69f228-0c6e-4434-a787-5fb7673c9273",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "a10c6772-a687-41bf-810b-027fc8cddd33",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "e9520e9f-4a68-4f5b-b6ea-bf812e157116",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "c0a11c70-5036-4cac-9da5-e85d32538471",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "bd3f0daf-fe2d-42f8-967e-bd90f76395f8",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "f77131aa-8d04-4a27-b795-61d10d4dba85",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "a86e83d2-ac3b-48c7-a353-57f9715863f3",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "d713df1c-441c-4bc4-907f-8db2ef2b0494",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "3a4b91cd-1014-4a6a-961e-adfed8aedd35",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "3a4b91cd-1014-4a6a-961e-adfed8aedd35",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "9fcb1c6f-4874-4d9c-b030-33583b64faa5",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Hugging Face' was found in the source record's text."
+  },
+  {
+    "source_id": "a2932563-9e07-48fd-9d91-fc8c55e37cec",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "b67802a6-4cb8-42ed-963d-c4fc44924e4a",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "0116e4f4-3022-4c7b-b4a2-2acc7f3e5b48",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "0116e4f4-3022-4c7b-b4a2-2acc7f3e5b48",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "9fcb1c6f-4874-4d9c-b030-33583b64faa5",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Hugging Face' was found in the source record's text."
+  },
+  {
+    "source_id": "384cc439-aeb8-42f5-952c-d881ec6f8a07",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "3c42d375-731c-4c1b-89f8-364d002bc283",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "a690b106-2bfd-43b2-ad90-78b04b520477",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "4faad9ba-e940-462c-b5a6-5610abaf30bb",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "65b03816-7e82-4df9-beff-29f8837d010a",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "f4d5c921-0045-4e3f-81e3-505aa00bfb52",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "d6c43afa-f4af-4fe1-8707-c9eb5199d111",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "12ba0aec-3baf-44b3-b604-3fc87beba3bd",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "621af77e-ffdc-4d23-a3f6-357aceb23742",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "603663f6-2c57-48ff-9855-6ba08bfd1efb",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "603663f6-2c57-48ff-9855-6ba08bfd1efb",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "3368cfbf-c102-4d9a-b596-0fece6e3b778",
+    "target_type": "tool",
+    "evidence": "Target entity name 'Descript' was found in the source record's text."
+  },
+  {
+    "source_id": "22fe0cca-68f3-4bef-a5b2-8d08929cf600",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "0daf13ff-d0af-460a-b5ea-83e19ed53a22",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "8c8fb7fa-6078-4739-b718-feb139cb931b",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "0f18eaa7-7ca3-4ea8-b440-9077b95a66a2",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "8e672f38-7358-4ac9-9273-b426282d6366",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "0b7dae79-807a-49c2-bbcf-27b63d08f63b",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "f695ac26-9f3a-4f96-8540-159130945ed5",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "4d923191-3359-4987-9247-bb5181d7853a",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "517d637b-e983-40cd-9107-cd86314dba94",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "bcfbb9c4-cd6b-44f2-9e83-177bbefbece9",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "cac43187-95b3-42de-8779-e1bdc6803e50",
+    "target_type": "repository",
+    "evidence": "Target entity name 'ollama' was found in the source record's text."
+  },
+  {
+    "source_id": "6a1c7be5-4a3b-4d56-948f-3ced7088edbf",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "75c1f330-8e14-4a46-8f82-e9f2c25db037",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "00d8216e-479d-4ed8-a3b6-0bbd42cc024c",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "cac43187-95b3-42de-8779-e1bdc6803e50",
+    "target_type": "repository",
+    "evidence": "Target entity name 'ollama' was found in the source record's text."
+  },
+  {
+    "source_id": "872acb06-e05f-4990-a0fd-a027bedd1ac3",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "ece8efb7-93a6-4f28-81be-52be31c0d263",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "e5167bd6-548b-4d36-90b4-e6fc7e5d38b3",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "93ef6c56-5b25-4922-a551-65436fdc3727",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "218e7433-451e-4162-91ab-c23673058fa3",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "c1a62026-5ef5-4342-b3ad-b4857c6e7c69",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "bd78556b-a178-4f31-b17a-df74f9c49e90",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "e690cd9d-6ee4-47ad-ac3f-585df3e4d2d5",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "2443632b-21b0-4e9d-b522-baf7f8a1c50f",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "5ce86a9c-13c8-483c-9026-a1be948111fc",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  },
+  {
+    "source_id": "d2b3d37a-6fb5-4d00-b5ad-9ddab7a63406",
+    "source_type": "model",
+    "relation": "references",
+    "target_id": "ed0cc746-f5fb-47a1-8847-a0ac3b0163df",
+    "target_type": "repository",
+    "evidence": "Target entity name 'transformers' was found in the source record's text."
+  }
+]
