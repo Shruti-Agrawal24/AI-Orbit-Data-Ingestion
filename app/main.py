@@ -1,5 +1,15 @@
 from fastapi import FastAPI, HTTPException
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
+from pathlib import Path
 import json
+
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+DATA_FILE = BASE_DIR / "data" / "processed" / "deduplicated_records.json"
+RELATIONSHIPS_FILE = BASE_DIR / "data" / "processed" / "relationships.json"
+FRONTEND_DIR = BASE_DIR / "app" / "frontend"
 
 
 app = FastAPI(
@@ -9,8 +19,15 @@ app = FastAPI(
 )
 
 
-DATA_FILE = "data/processed/deduplicated_records.json"
-RELATIONSHIPS_FILE = "data/processed/relationships.json"
+# ---------------------------------------------------------
+# STATIC FRONTEND
+# ---------------------------------------------------------
+
+app.mount(
+    "/static",
+    StaticFiles(directory=FRONTEND_DIR),
+    name="static"
+)
 
 
 def load_json(path):
@@ -19,19 +36,12 @@ def load_json(path):
 
 
 # ---------------------------------------------------------
-# ROOT
+# ROOT - VISUAL DASHBOARD
 # ---------------------------------------------------------
 
 @app.get("/")
 def root():
-
-    return {
-        "project": "AI Orbit Data API",
-        "status": "running",
-        "records_endpoint": "/records",
-        "relationships_endpoint": "/relationships",
-        "docs": "/docs"
-    }
+    return FileResponse(FRONTEND_DIR / "index.html")
 
 
 # ---------------------------------------------------------
@@ -74,9 +84,7 @@ def get_record(record_id: str):
 # ---------------------------------------------------------
 
 @app.get("/records/type/{entity_type}")
-def get_records_by_type(
-    entity_type: str
-):
+def get_records_by_type(entity_type: str):
 
     records = load_json(DATA_FILE)
 
@@ -91,6 +99,7 @@ def get_records_by_type(
         "total": len(filtered),
         "records": filtered
     }
+
 
 # ---------------------------------------------------------
 # SEARCH RECORDS
@@ -133,6 +142,7 @@ def search_records(q: str):
         "records": results
     }
 
+
 # ---------------------------------------------------------
 # RELATIONSHIPS
 # ---------------------------------------------------------
@@ -140,9 +150,7 @@ def search_records(q: str):
 @app.get("/relationships")
 def get_relationships():
 
-    relationships = load_json(
-        RELATIONSHIPS_FILE
-    )
+    relationships = load_json(RELATIONSHIPS_FILE)
 
     return {
         "total": len(relationships),

@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Orbit | Data Intelligence Platform</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-logo">◉</div>
+
+            <div>
+                <h2>AI Orbit</h2>
+                <span>Data Intelligence Platform</span>
+            </div>
+        </div>
+
+        <nav class="navigation">
+
+            <button class="nav-item active" onclick="showSection('dashboard', this)">
+                <span>⌂</span>
+                Dashboard
+            </button>
+
+            <button class="nav-item" onclick="showSection('entities', this)">
+                <span>⌕</span>
+                Entities
+            </button>
+
+            <button class="nav-item" onclick="showSection('relationships', this)">
+                <span>⌘</span>
+                Relationships
+            </button>
+
+            <button class="nav-item" onclick="showSection('quality', this)">
+                <span>✓</span>
+                Data Quality
+            </button>
+
+            <button class="nav-item" onclick="showSection('pipeline', this)">
+                <span>⚙</span>
+                Pipeline
+            </button>
+
+            <button class="nav-item" onclick="showSection('about', this)">
+                <span>ⓘ</span>
+                About
+            </button>
+
+        </nav>
+
+        <div class="connection-card">
+
+            <div class="connection-dot"></div>
+
+            <div>
+                <strong>API Connected</strong>
+                <p>All systems operational</p>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main">
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+
+            <div>
+                <h1>Welcome to <span>AI Orbit</span></h1>
+                <p>AI ecosystem discovery & knowledge layer</p>
+            </div>
+
+            <div class="top-actions">
+
+                <button class="outline-btn" onclick="openDocs()">
+                    ◫ API Docs
+                </button>
+
+                <button class="health-btn" onclick="checkHealth()">
+                    ♥ Health Check
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================= DASHBOARD ================= -->
+
+        <section id="dashboard" class="section active-section">
+
+            <!-- HERO -->
+            <div class="hero">
+
+                <div class="hero-content">
+
+                    <div class="status-pill">
+                        ⚡ PIPELINE ACTIVE
+                    </div>
+
+                    <h2>
+                        Discover.
+                        <br>
+                        Connect.
+                        <br>
+                        Understand.
+                    </h2>
+
+                    <p>
+                        AI Orbit aggregates data from multiple sources
+                        and transforms it into structured intelligence
+                        you can explore.
+                    </p>
+
+                </div>
+
+                <div class="orbit-graphic">
+
+                    <div class="orbit-ring ring-one"></div>
+                    <div class="orbit-ring ring-two"></div>
+                    <div class="orbit-ring ring-three"></div>
+
+                    <div class="orbit-core">◉</div>
+
+                    <div class="planet planet-one"></div>
+                    <div class="planet planet-two"></div>
+                    <div class="planet planet-three"></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- METRICS -->
+            <div class="metrics">
+
+                <div class="metric-card blue">
+
+                    <div class="metric-icon">◆</div>
+
+                    <div>
+                        <p>Total Entities</p>
+                        <h3 id="totalEntities">—</h3>
+                        <span>Across all entity types</span>
+                    </div>
+
+                    <div class="mini-line blue-line"></div>
+
+                </div>
+
+
+                <div class="metric-card purple">
+
+                    <div class="metric-icon">🔗</div>
+
+                    <div>
+                        <p>Relationships</p>
+                        <h3 id="totalRelationships">—</h3>
+                        <span>Entity connections</span>
+                    </div>
+
+                    <div class="mini-line purple-line"></div>
+
+                </div>
+
+
+                <div class="metric-card amber">
+
+                    <div class="metric-icon">◆</div>
+
+                    <div>
+                        <p>Entity Types</p>
+                        <h3 id="entityTypes">—</h3>
+                        <span>Categorized entities</span>
+                    </div>
+
+                    <div class="mini-line amber-line"></div>
+
+                </div>
+
+
+                <div class="metric-card green">
+
+                    <div class="metric-icon">✓</div>
+
+                    <div>
+                        <p>Validation Errors</p>
+                        <h3 id="validationErrors">0</h3>
+                        <span>Data quality score: 100%</span>
+                    </div>
+
+                    <div class="mini-line green-line"></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- LOWER GRID -->
+            <div class="dashboard-grid">
+
+                <!-- ENTITY DISTRIBUTION -->
+                <div class="panel distribution-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <h3>Entity Distribution</h3>
+                            <p>AI ecosystem entities by category</p>
+                        </div>
+
+                        <select id="distributionFilter">
+                            <option>All Time</option>
+                        </select>
+
+                    </div>
+
+                    <div id="distribution"></div>
+
+                </div>
+
+
+                <!-- RECENT ENTITIES -->
+                <div class="panel recent-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <h3>Recent Entities</h3>
+                            <p>Latest discovered entities</p>
+                        </div>
+
+                        <button class="small-btn"
+                                onclick="showSection('entities')">
+                            View All →
+                        </button>
+
+                    </div>
+
+                    <div id="recentEntities"></div>
+
+                </div>
+
+
+                <!-- PIPELINE -->
+                <div class="panel pipeline-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <h3>Pipeline Status</h3>
+                            <p>Execution pipeline overview</p>
+                        </div>
+
+                        <button class="small-btn"
+                                onclick="showSection('pipeline')">
+                            View Report →
+                        </button>
+
+                    </div>
+
+                    <div class="pipeline">
+
+                        <div class="pipeline-step completed">
+                            <div class="step-number">✓</div>
+                            <div>
+                                <strong>1. Data Discovery</strong>
+                                <span>Completed</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step completed">
+                            <div class="step-number">✓</div>
+                            <div>
+                                <strong>2. Data Cleaning</strong>
+                                <span>Completed</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step completed">
+                            <div class="step-number">✓</div>
+                            <div>
+                                <strong>3. Normalization</strong>
+                                <span>Completed</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step completed">
+                            <div class="step-number">✓</div>
+                            <div>
+                                <strong>4. Deduplication</strong>
+                                <span>Completed</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step completed">
+                            <div class="step-number">✓</div>
+                            <div>
+                                <strong>5. Relationship Mapping</strong>
+                                <span>Completed</span>
+                            </div>
+                        </div>
+
+                        <div class="pipeline-step completed">
+                            <div class="step-number">✓</div>
+                            <div>
+                                <strong>6. Validation</strong>
+                                <span>Completed</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        
+<!-- ================= ENTITIES ================= -->
+
+<section id="entities" class="section">
+
+    <div class="section-title">
+        <h2>Entity Directory</h2>
+        <p>Explore all structured AI ecosystem records.</p>
+    </div>
+
+    <div class="search-box">
+        <input
+            id="searchInput"
+            type="text"
+            placeholder="Search entities..."
+        >
+
+        <button onclick="searchEntities()">
+            Search
+        </button>
+    </div>
+
+    <div id="entityList" class="entity-grid"></div>
+
+</section>
+
+
+
+
+        <!-- ================= RELATIONSHIPS ================= -->
+
+        <section id="relationships" class="section">
+
+            <div class="section-title">
+                <h2>Relationship Graph</h2>
+                <p>Connections between AI ecosystem entities.</p>
+            </div>
+
+            <div class="panel relationship-panel">
+
+                <div class="relationship-summary">
+                    <div>
+                        <span>Total Relationships</span>
+                        <strong id="relationshipCount">—</strong>
+                    </div>
+
+                    <div>
+                        <span>Graph Status</span>
+                        <strong class="success-text">Connected</strong>
+                    </div>
+                </div>
+
+                <div id="relationshipList"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= QUALITY ================= -->
+
+        <section id="quality" class="section">
+
+            <div class="section-title">
+                <h2>Data Quality</h2>
+                <p>Validation and dataset health information.</p>
+            </div>
+
+            <div class="quality-card">
+
+                <div class="quality-icon">✓</div>
+
+                <h2>Validation Passed</h2>
+
+                <p>
+                    The AI Orbit dataset is currently available
+                    through the API and passed the configured validation checks.
+                </p>
+
+                <div class="quality-score">
+                    <strong>100%</strong>
+                    <span>Data Quality Score</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= PIPELINE ================= -->
+
+        <section id="pipeline" class="section">
+
+            <div class="section-title">
+                <h2>Pipeline Execution</h2>
+                <p>AI Orbit data processing workflow.</p>
+            </div>
+
+            <div class="pipeline-large">
+
+                <div class="large-step">
+                    <span>01</span>
+                    <div>
+                        <h3>Data Discovery</h3>
+                        <p>Collect AI ecosystem data from configured sources.</p>
+                    </div>
+                    <b>Completed</b>
+                </div>
+
+                <div class="large-step">
+                    <span>02</span>
+                    <div>
+                        <h3>Data Cleaning</h3>
+                        <p>Remove invalid and incomplete records.</p>
+                    </div>
+                    <b>Completed</b>
+                </div>
+
+                <div class="large-step">
+                    <span>03</span>
+                    <div>
+                        <h3>Normalization</h3>
+                        <p>Convert records into a common schema.</p>
+                    </div>
+                    <b>Completed</b>
+                </div>
+
+                <div class="large-step">
+                    <span>04</span>
+                    <div>
+                        <h3>Deduplication</h3>
+                        <p>Resolve duplicate entities.</p>
+                    </div>
+                    <b>Completed</b>
+                </div>
+
+                <div class="large-step">
+                    <span>05</span>
+                    <div>
+                        <h3>Relationship Mapping</h3>
+                        <p>Create connections between related entities.</p>
+                    </div>
+                    <b>Completed</b>
+                </div>
+
+                <div class="large-step">
+                    <span>06</span>
+                    <div>
+                        <h3>Validation</h3>
+                        <p>Verify schema and data quality.</p>
+                    </div>
+                    <b>Completed</b>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section id="about" class="section">
+
+            <div class="section-title">
+                <h2>About AI Orbit</h2>
+                <p>AI ecosystem data ingestion and discovery platform.</p>
+            </div>
+
+            <div class="about-card">
+
+                <div class="about-logo">◉</div>
+
+                <h2>AI Orbit Data Intelligence Platform</h2>
+
+                <p>
+                    AI Orbit collects, processes, normalizes and exposes
+                    structured information from the AI ecosystem through
+                    a FastAPI-powered data layer.
+                </p>
+
+                <div class="about-tech">
+
+                    <span>FastAPI</span>
+                    <span>Python</span>
+                    <span>JSON</span>
+                    <span>REST API</span>
+                    <span>Data Processing</span>
+                    <span>Knowledge Graph</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<div id="toast" class="toast"></div>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>
